@@ -105,7 +105,6 @@
     .hero-slide:nth-child(3) { object-position: center 42%; }
     .hero-slide:nth-child(4) { object-position: center 48%; }
     .hero-slide:nth-child(5) { object-position: center 54%; }
-    .hero-slide:nth-child(6) { object-position: center 72%; }
     .hero-slide:nth-child(7) { object-position: center 52%; }
     .hero-slide:nth-child(8) { object-position: center 55%; }
     .hero-slide:nth-child(9) { object-position: center 50%; }
@@ -120,11 +119,11 @@
         object-fit: contain;
       }
 
-      /* 6枚目の縦写真は、走るバイクを大きく見せる */
-      .hero-slide:nth-child(6),
-      .hero-slide:nth-child(6).is-active {
+      /* RYUSEIの縦の走行写真は、スライド順に関係なく大きく表示する */
+      .hero-slide-ryusei-action,
+      .hero-slide-ryusei-action.is-active {
         object-fit: cover;
-        object-position: center 66%;
+        object-position: center 72%;
       }
 
     }
@@ -663,7 +662,7 @@
       <img class="hero-slide" src="images/hero-ryouya.jpg" alt="">
       <img class="hero-slide" src="images/hero-ns250r-ryusei.jpg" alt="">
       <img class="hero-slide" src="images/hero-kazuma.jpg" alt="">
-      <img class="hero-slide" src="images/hero-ryusei.jpg" alt="">
+      <img class="hero-slide hero-slide-ryusei-action" src="images/hero-ryusei.jpg" alt="">
       <img class="hero-slide" src="images/hero-zrx400-blurred.png" alt="">
       <img class="hero-slide" src="images/hero-daeg.jpg" alt="">
       <img class="hero-slide" src="images/hero-ryusei-ryouya.jpg" alt="">
