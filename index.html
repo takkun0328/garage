@@ -123,7 +123,7 @@
       .hero-slide-ryusei-action,
       .hero-slide-ryusei-action.is-active {
         object-fit: cover;
-        object-position: center 72%;
+        object-position: center 66%;
       }
 
     }
@@ -388,6 +388,11 @@
     .photo-frame img.full-bike {
       object-fit: contain;
       padding: 0;
+    }
+
+    .photo-frame img.ryouya-zrx-bike {
+      transform: scale(1.1);
+      transform-origin: center bottom;
     }
 
     /* 横長写真は画面いっぱいに見せつつ、車体側を中心に表示 */
@@ -721,7 +726,7 @@
     <section aria-labelledby="garage-title">
       <div class="section-heading">
         <h2 id="garage-title">Garage Members</h2>
-        <span class="count">6 CURRENT BIKES</span>
+        <span class="count">7 CURRENT BIKES</span>
       </div>
 
       <div class="garage-grid">
@@ -746,6 +751,18 @@
             <h3>HONDA CB400SF</h3>
             <p class="comment">VTECの音と一緒に、どこまでも。</p>
             <div class="bike-specs"><span class="specs-label">MAJOR SPECS · 1999 NC39</span><dl><dt>発売</dt><dd>1999年</dd><dt>排気量</dt><dd>399cc</dd><dt>最高出力</dt><dd>53PS / 11,000rpm</dd><dt>車両重量</dt><dd>188kg</dd></dl></div>
+          </div>
+        </article>
+
+        <article class="bike-card">
+          <div class="photo-frame">
+            <img class="full-bike ryouya-zrx-bike" src="images/zrx400-ryouya.png" alt="RYOUYAのKAWASAKI ZRX400" loading="lazy" decoding="async">
+          </div>
+          <div class="card-body">
+            <p class="owner">OWNER / RYOUYA</p>
+            <h3>KAWASAKI ZRX400</h3>
+            <p class="comment">RYOUYAの新しい相棒。これから家族との思い出を重ねる一台。</p>
+            <div class="bike-specs"><span class="specs-label">MAJOR SPECS · 1994 MODEL REFERENCE</span><dl><dt>発売</dt><dd>1994年</dd><dt>排気量</dt><dd>399cc</dd><dt>最高出力</dt><dd>53PS / 11,000rpm</dd><dt>乾燥重量</dt><dd>185kg</dd></dl></div>
           </div>
         </article>
 
